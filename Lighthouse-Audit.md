@@ -14,7 +14,7 @@ Hier uit zijn een paar dingen naar voren gekomen.
 ## Contrast
 "Background and foreground colors do not have a sufficient contrast ratio." De kleuren van de achtergrond en voorgrond hebben niet het optimale contrast.
 
-Om dit probleem op te lossen moet je de background en foreground meer contrast aan elkaar geven. Dus bijvoorbeeld de foreground donkerder en de background lichter. 
+Om dit probleem op te lossen moet je de background en foreground meer contrast aan elkaar geven. Dus bijvoorbeeld de foreground donkerder en de background lichter. Bijvoorbeeld --> color: rgb(130, 3, 3);
 
 ## Navigation
 "Heading elements are not in a sequentially-descending order."
