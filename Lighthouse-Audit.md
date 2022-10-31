@@ -16,6 +16,9 @@ Hier uit zijn een paar dingen naar voren gekomen.
 
 Om dit probleem op te lossen moet je de background en foreground meer contrast aan elkaar geven. Dus bijvoorbeeld de foreground donkerder en de background lichter. Bijvoorbeeld --> color: rgb(130, 3, 3);
 
+![image](https://user-images.githubusercontent.com/112861116/199075597-93cae4b4-84b4-47b5-9522-acecc2f96868.png)
+
+
 ## Navigation
 "Heading elements are not in a sequentially-descending order."
 ![image](https://user-images.githubusercontent.com/112861116/197511170-2bc672de-6f93-4895-ac66-0f303b3aa8ac.png)
