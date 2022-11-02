@@ -11,3 +11,10 @@ Ook kon je geen drop down menu selecteren op deze manier.
 
 ![image](https://user-images.githubusercontent.com/112861116/199482193-540ba9bf-1e71-4c1f-a9f1-d2ba8740ff2d.png)
 Verder zijn er componenten die bewegen, hierdoor is het lastig om de focus er bij te houden.
+
+
+***
+## screen reader test
+Bij deze test waren er meerdere keren dat ik alleen koppeling of knop te horen kreeg zonder een specefieke hint waar het mij heen zou leiden. Hierdoor kan je niet gemakkelijk door de site heen navigeren. Verder zijn er een paar bewegende plaatjes op de website dit is niet te doen voor de screen reader.
+
+
